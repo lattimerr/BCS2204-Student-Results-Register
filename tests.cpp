@@ -27,7 +27,7 @@ int main() {
           "last record removed");
 
     reg.add(Student{"VU003", "Cathy", 91.0});
-    reg.add(Student{"VU004", "Derrick", 61.0}); // duplicate marks for stability check
+    reg.add(Student{"VU004", "Derrick", 61.0});
     auto byMark = [](const Student& x, const Student& y) { return x.mark < y.mark; };
 
     Student copyData[4] = {a, Student{"VU002", "Brian", 61.0},
