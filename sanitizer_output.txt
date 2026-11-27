@@ -1,0 +1,20 @@
+T1: PASS - empty register rejects removal/search safely
+T2: PASS - one valid record is inserted
+T3: PASS - duplicate registration number rejected
+T4: PASS - mark above 100 rejected
+T5: PASS - first record removed
+T6: PASS - last record removed
+T7: PASS - insertion sort orders mixed input
+T8: PASS - merge sort orders reversed input
+T9: PASS - insertion sort preserves order of equal marks
+T10: PASS - merge sort preserves order of equal marks
+T11: PASS - binary search finds present key on sorted records
+T12: PASS - binary search reports absent key
+T13: PASS - copy constructor performs an independent deep copy
+T14: PASS - out-of-range access is rejected safely
+T15: PASS - insertion sort handles already-sorted input
+T16: PASS - merge sort handles already-sorted input
+T17: PASS - loads ten valid records from the supplied text file
+T18: PASS - non-finite mark rejected safely
+
+TEST SUMMARY: 18/18 passed; 0 failed.

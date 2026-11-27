@@ -1,0 +1,10 @@
+VU-BCS-2401-1001,Amina Nansubuga,78.50
+VU-BCS-2401-1002,Brian Kato,64.00
+VU-BCS-2401-1003,Cathy Namuli,91.25
+VU-BCS-2401-1004,Daniel Ssemanda,55.75
+VU-BCS-2401-1005,Esther Achieng,83.00
+VU-BCS-2401-1006,Faridah Nakato,72.50
+VU-BCS-2401-1007,George Okello,69.00
+VU-BCS-2401-1008,Hannah Atim,88.25
+VU-BCS-2401-1009,Ivan Mugisha,47.50
+VU-BCS-2401-1010,Joan Nakitto,95.00
