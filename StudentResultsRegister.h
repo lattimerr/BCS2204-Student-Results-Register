@@ -16,7 +16,7 @@ struct Student {
     double mark{};
 };
 
-// A small owning dynamic array. It deliberately does not use an STL container.
+
 template <typename T>
 class DynamicArray {
 public:
@@ -208,7 +208,6 @@ private:
     DynamicArray<T> records_;
 };
 
-// Comparator-based insertion sort. The comparator means "comes before".
 template <typename T, typename Compare>
 void insertionSort(T* items, std::size_t count, Compare comp) {
     if (items == nullptr) return;
@@ -254,7 +253,6 @@ void mergeSort(T* items, std::size_t count, Compare comp) {
     delete[] temporary;
 }
 
-// Returns a matching index, or -1 if no matching key exists.
 template <typename T, typename Key, typename KeyOf>
 long long iterativeBinarySearch(const T* items, std::size_t count,
                                 const Key& key, KeyOf keyOf) {
